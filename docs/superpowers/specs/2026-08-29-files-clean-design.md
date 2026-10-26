@@ -21,7 +21,7 @@ CLI-утилита: рекурсивно переименовывает **тол
 
 ## Toolchain
 
-- Node.js `24.20.0`
+- Node.js `22.23.4` or newer
 - pnpm
 - TypeScript (strict, по образцу `docs/old/project/tsconfig.json`)
 - Biome (по образцу `docs/old/project/biome.json`)
@@ -31,7 +31,7 @@ CLI-утилита: рекурсивно переименовывает **тол
 ### Зависимости
 
 - runtime: `dotenv`, `zod`, `winston`, `winston-daily-rotate-file`
-- dev: `@biomejs/biome`, `typescript`, `tsx`, `tsdown`, `@types/node` (под Node 24)
+- dev: `@biomejs/biome`, `typescript`, `tsx`, `tsdown`, `@types/node`
 
 Новые библиотеки сверх этого — только по явной просьбе.
 

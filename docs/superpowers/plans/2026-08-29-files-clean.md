@@ -6,11 +6,11 @@
 
 **Architecture:** Flat `src/` modules without a framework: `config` → `logger` → `sanitize` → `rename` → `main`. Build with tsdown.
 
-**Tech Stack:** Node 24.20.0, pnpm, TypeScript, Biome, dotenv, zod, winston, winston-daily-rotate-file, tsx, tsdown
+**Tech Stack:** Node 22.23.4 or newer, pnpm, TypeScript, Biome, dotenv, zod, winston, winston-daily-rotate-file, tsx, tsdown
 
 ## Global Constraints
 
-- Node.js `24.20.0`; packageManager pnpm
+- Node.js `22.23.4` or newer; packageManager pnpm
 - Allowed deps only: dotenv, zod, winston, winston-daily-rotate-file (+ listed devDeps)
 - Arrow functions; destructure params in body; async/await
 - No `LOG_DIR` env; logs always `./logs`
@@ -25,7 +25,7 @@
 **Files:**
 - Create: `package.json`, `tsconfig.json`, `biome.json`, `tsdown.config.ts`, `.gitignore`, `.env.example`
 
-- [ ] **Step 1: Write scaffold files** (engines node 24.20.0; scripts start/build/lint/format/typecheck/test/check; deps as in AGENTS.md)
+- [ ] **Step 1: Write scaffold files** (engines node >=22.23.4; scripts start/build/lint/format/typecheck/test/check; deps as in AGENTS.md)
 - [ ] **Step 2: `pnpm install`**
 - [ ] **Step 3: Verify `pnpm typecheck` succeeds on empty/minimal src later**
 

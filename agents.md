@@ -12,7 +12,7 @@ CLI `files-clean`: рекурсивно переименовывает **тол�
 
 ## Toolchain
 
-- Node.js `24.20.0`, pnpm, TypeScript (strict), Biome
+- Node.js `22.23.4` or newer, pnpm, TypeScript (strict), Biome
 - Dev-запуск: `tsx` (`pnpm start`)
 - Сборка: `tsdown` → `dist/` (`pnpm build`); runtime-зависимости бандлятся в `main.mjs`
 - Тесты: `tsx --test`
